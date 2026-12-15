@@ -1,21 +1,21 @@
 class Hennery < Formula
   desc "Self-hosted cockpit for ACP coding agents"
   homepage "https://github.com/marcinwadon/hennery"
-  version "0.14.0"
+  version "0.14.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/marcinwadon/hennery/releases/download/v0.14.0/hennery-aarch64-apple-darwin.tar.xz"
-      sha256 "37446685005b44c7eb8f27bdf331abdf8b3c7a8c7acacfe1cfb0a07e0ac1a921"
+      url "https://github.com/marcinwadon/hennery/releases/download/v0.14.1/hennery-aarch64-apple-darwin.tar.xz"
+      sha256 "3b875045ecc39e80101b88c6244c1b55d84d9104dc23c76f6778b0c6b82133c2"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/marcinwadon/hennery/releases/download/v0.14.0/hennery-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "03167dfb7bc5671f58f0bda5a545823bc1f459d612fadf935217b79f2d4474a9"
+      url "https://github.com/marcinwadon/hennery/releases/download/v0.14.1/hennery-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "0e56cdfbd36deb13795a683eae82e1a08e58e4ea3903d03271bf42f2b4dffd7e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/marcinwadon/hennery/releases/download/v0.14.0/hennery-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "5407394f321a7367880abe160dbcf773e293b6b7fa0b042fb53bc99ec19b02ca"
+      url "https://github.com/marcinwadon/hennery/releases/download/v0.14.1/hennery-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "bcf6e7cb3d12d8b1361a0789ecfdbf8e6b150f470fb0e99fe581e9378f066015"
     end
   end
   license "AGPL-3.0-only"
